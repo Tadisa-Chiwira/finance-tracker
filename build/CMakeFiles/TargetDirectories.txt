@@ -1,0 +1,3 @@
+C:/finance-tracker/build/CMakeFiles/finance-tracker.dir
+C:/finance-tracker/build/CMakeFiles/edit_cache.dir
+C:/finance-tracker/build/CMakeFiles/rebuild_cache.dir
